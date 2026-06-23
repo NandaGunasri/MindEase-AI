@@ -1,0 +1,12 @@
+.env
+.env.*
+.streamlit/secrets.toml
+**pycache**/
+*.pyc
+venv/
+.env.local
+.env.production
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
